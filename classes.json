@@ -1,0 +1,26 @@
+{
+    "classes": [
+        "martelo",
+        "maco",
+        "chave_fendas",
+        "formao",
+        "alicate",
+        "tesouras_corte"
+    ],
+    "label_to_class": {
+        "0": "martelo",
+        "1": "maco",
+        "2": "chave_fendas",
+        "3": "formao",
+        "4": "alicate",
+        "5": "tesouras_corte"
+    },
+    "class_to_label": {
+        "martelo": 0,
+        "maco": 1,
+        "chave_fendas": 2,
+        "formao": 3,
+        "alicate": 4,
+        "tesouras_corte": 5
+    }
+}
